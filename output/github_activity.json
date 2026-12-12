@@ -1,6 +1,55 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "owner": "talhacdc07-prog",
-  "projects": [],
-  "has_activity": false
+  "projects": [
+    {
+      "name": "talhacdc07-prog.github.io",
+      "description": "Personal portfolio site",
+      "commits": [
+        {
+          "message": "Site yeniden tasarlandi: gercek ekran goruntuleri, filtrelenebilir zaman cizelgesi, CV yazdirma",
+          "sha": "c235656075f863a183aec27413e2293ab7aaa894"
+        },
+        {
+          "message": "Kisisel site: yetkinlikler ve proje zaman cizelgesi",
+          "sha": "144abc6498fe650626401c4e459f731f257cc7b6"
+        }
+      ]
+    },
+    {
+      "name": "talhacdc07-prog",
+      "description": "Profile README",
+      "commits": [
+        {
+          "message": "Profil: kisisel site baglantisi",
+          "sha": "a46395ce989a45db60e10dec520ffa09e7050fa0"
+        },
+        {
+          "message": "Profil README",
+          "sha": "0645450d762bfe379b110ffecd64c94428cc07bb"
+        }
+      ]
+    },
+    {
+      "name": "agno-hesaplayici",
+      "description": "GPA/AGNO calculator, single page, works offline (live demo on GitHub Pages)",
+      "commits": [
+        {
+          "message": "AGNO hesaplayici: tek sayfa, testli hesap mantigi",
+          "sha": "7a4b59876343b7502840be9ff7fabf96f69eb172"
+        }
+      ]
+    },
+    {
+      "name": "tr-utils",
+      "description": "Turkish text, TCKN, IBAN and phone helpers (zero dependencies, tested)",
+      "commits": [
+        {
+          "message": "tr-utils: Turkce metin, TCKN, IBAN, telefon yardimcilari",
+          "sha": "b8e12f597e341d169919864791c62f1508ec9b91"
+        }
+      ]
+    }
+  ],
+  "has_activity": true
 }
